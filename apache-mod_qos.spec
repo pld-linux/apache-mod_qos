@@ -15,7 +15,7 @@ BuildRequires:	apache-devel >= 2.0.0
 BuildRequires:	autoconf
 BuildRequires:	libpng-devel
 BuildRequires:	openssl-devel
-BuildRequires:	pcre-devel
+BuildRequires:	pcre2-8-devel
 BuildRequires:	rpmbuild(macros) >= 1.268
 Requires:	apache(modules-api) = %apache_modules_api
 BuildRoot:	%{tmpdir}/%{name}-%{version}-root-%(id -u -n)
